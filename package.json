@@ -7,8 +7,8 @@
         "dev": "vite",
         "build": "vite build",
         "preview": "vite preview",
-        "cf:dev": "npm run build && npx wrangler pages dev ./dist",
-        "cf:deploy": "npm run build && npx wrangler pages deploy ./dist"
+        "cf:dev": "npm run build && npx wrangler dev",
+        "cf:deploy": "npm run build && npx wrangler deploy"
     },
     "dependencies": {
         "vue": "^3.4.0",
